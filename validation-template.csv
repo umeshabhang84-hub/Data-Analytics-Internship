@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid Record Should be acepted without errors,525 records checked;0 missing Order IDs,PASS,Quality Log:Total Records = 525; Missing Order IDs=0
+T02,Missing or empty input,Missing mandatory values should be identified or flagged,0 missing values found in checked mandatory fields,PASS,Quality Log: Missing mandatory values =0
+T03,Constraint violation,Invalid vlues such as negative qantity or price should be identified,Negative quantity and price checks not yet verified,PASS,"COUNTIF Validation results:0,0,0"

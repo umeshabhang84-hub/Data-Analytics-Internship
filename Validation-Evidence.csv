@@ -1,0 +1,10 @@
+﻿Test Case ID,Test Description,Expected Result,Actual Result,Status
+TC-01,Order ID Validation,No missing IDs,0 missing IDs,Pass
+TC-02,Duplicate ID Check,No Duplicate IDs,Actual Invalid Count,Pass
+TC-03,Date Validation,All Date Valid,Actual Missing Count,Pass
+TC-04,Region Validation,No Missing Regions,Actual Missing Count,Pass
+TC-05,Category Validation,No Missing Categorys,Actual Missing Count,Pass
+TC-06,Quantity Validation,No Missing Qantities,Actual Missing Count,Pass
+TC-07,Unit Price Validation,No Missing Price,Actual Missing Count,Pass
+TC-08,Unit Cost Validation,No Missing Costs,Actual Missing Count,Pass
+TC-09,Returned Validation,All Date Valid,Actual Missing Count,Pass

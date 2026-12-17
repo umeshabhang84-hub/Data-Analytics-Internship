@@ -1,0 +1,12 @@
+﻿Validation Check,Result,Status
+Total Records,525,Verified
+Missing Order IDs,0,Pass
+Duplicate Order ID Entries,0,Pass
+Missing Dates,0,Pass
+Invalid Dates,0,Pass
+Missing Regions,0,Pass
+Missing Catgories,0,Pass
+Missing Quantity,0,Pass
+Mising Unit Price,0,Pass
+Mising unit  Cost,0,Pass
+Invalid Return Vaues,0,Pass
